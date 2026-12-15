@@ -2,6 +2,20 @@
 
 A quiz app for learning musical notation symbols (e.g. *Ganze Note*, *Akkolade*).
 
+## Run the quiz
+
+```
+python3 scripts/fetch_images.py   # once, to download the symbol images
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000. (Opening `index.html` directly from disk does not work,
+because browsers block loading `data/symbols.json` from `file://`.)
+
+How it works: a term is shown and read aloud (German speech via the browser), and you pick
+the matching symbol out of five. A correct answer plays a short jingle, rains confetti emoji
+and adds one to the counter. A wrong answer is greyed out so you can try again.
+
 ## Data
 
 - `data/symbols.json` – 81 quiz items. Each has a `term` (the answer), optional `aliases`,
