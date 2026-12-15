@@ -1,0 +1,1745 @@
+{
+  "source": {
+    "title": "Liste musikalischer Symbole",
+    "url": "https://de.wikipedia.org/wiki/Liste_musikalischer_Symbole",
+    "text_license": "CC BY-SA 4.0",
+    "retrieved": "2026-12-15"
+  },
+  "note": "Each image has its own license; see images[].license and CREDITS.md.",
+  "symbols": [
+    {
+      "id": "notensystem",
+      "term": "Notensystem",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Grundlegendes System, bestehend aus fünf Notenlinien, in dem die Noten eingetragen werden.",
+      "images": [
+        {
+          "file": "assets/symbols/music-staff.svg",
+          "source_file": "Music-staff.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-staff.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Music-staff.svg",
+          "author": "Ummagumma",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "hilfslinien",
+      "term": "Hilfslinien",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Kurze Zusatzlinien, die verwendet werden, wenn eine Note außerhalb der Notenlinien liegt.",
+      "images": [
+        {
+          "file": "assets/symbols/music-ledger.svg",
+          "source_file": "Music-ledger.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-ledger.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Music-ledger.svg",
+          "author": "Ummagumma",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "taktstrich",
+      "term": "Taktstrich",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Der Taktstrich trennt zwei aufeinanderfolgende Takte.",
+      "images": [
+        {
+          "file": "assets/symbols/music-bar.svg",
+          "source_file": "Music-bar.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-bar.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Music-bar.svg",
+          "author": "derivative work: Cflm001 (talk)\nMusic-bar.png: User:Denelson83",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "doppelstrich",
+      "term": "Doppelstrich",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Der Doppelstrich trennt zwei aufeinanderfolgende Abschnitte eines Stücks.",
+      "images": [
+        {
+          "file": "assets/symbols/music-doublebar.svg",
+          "source_file": "Music-doublebar.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-doublebar.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Music-doublebar.svg",
+          "author": "Ummagumma",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "schlussstrich",
+      "term": "Schlussstrich",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Der Schlussstrich markiert das Ende eines Stücks.",
+      "images": [
+        {
+          "file": "assets/symbols/music-endbar.svg",
+          "source_file": "Music-endbar.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-endbar.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Music-endbar.svg",
+          "author": "Music-endbar.png: User:Denelson83\nderivative work: Gregors (talk) 15:47, 24 March 2011 (UTC)",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "gestrichelter-taktstrich",
+      "term": "Gestrichelter Taktstrich",
+      "aliases": [],
+      "categories": [
+        "Notensystem"
+      ],
+      "description": "Der gestrichelte Taktstrich wird verwendet, um lange Takte in logische Abschnitte zu unterteilen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-dottedbar.svg",
+          "source_file": "Music-dottedbar.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-dottedbar.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Music-dottedbar.svg",
+          "author": "Ummagumma",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "violinschlussel-g-schlussel",
+      "term": "Violinschlüssel (G-Schlüssel)",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Der Mittelpunkt der Spirale markiert die Linie, der der Ton G über dem mittleren C zugeordnet ist. Normalerweise ist dies die zweite Linie von unten. Das mittlere C kommt in diesem Fall auf der ersten Hilfslinie unter dem System zu liegen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-gclef.svg",
+          "source_file": "Music-GClef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-GClef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Music-GClef.svg",
+          "author": "Ch1902",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "altschlussel-bratschen-oder-c-schlussel",
+      "term": "Altschlüssel (Bratschen- oder C-Schlüssel)",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Der Mittelpunkt des Schlüssels markiert die Linie, der das mittlere C zugeordnet ist. Beim Altschlüssel ist dies die mittlere Linie. Dieser Schlüssel wird für die Viola verwendet.",
+      "images": [
+        {
+          "file": "assets/symbols/music-cclef.svg",
+          "source_file": "Music-Cclef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-Cclef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Music-Cclef.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "bassschlussel-f-schlussel",
+      "term": "Bassschlüssel (F-Schlüssel)",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Die Punkte rechts von der Schleife markieren die Linie, der der Ton F unter dem mittleren C zugeordnet ist. Beim Bassschlüssel ist dies die vierte Linie von unten. Das mittlere C kommt in diesem Fall auf der ersten Hilfslinie über dem System zu liegen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-fclef.svg",
+          "source_file": "Music-Fclef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-Fclef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Music-Fclef.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "neutraler-schlussel",
+      "term": "Neutraler Schlüssel",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Neutrale Schlüssel werden für Instrumente ohne definierte Tonhöhe (Perkussion) verwendet, wobei jede Linie und jeder Zwischenraum einem Instrument zugeordnet ist. Wenn nur eine Stimme notiert werden soll, wird oft auch nur eine einzelne Linie verwendet, auf der dann die Noten geschrieben sind.",
+      "images": [
+        {
+          "file": "assets/symbols/music-neutralclef.svg",
+          "source_file": "Music-neutralclef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-neutralclef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Music-neutralclef.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        },
+        {
+          "file": "assets/symbols/music-unpitchedclef.svg",
+          "source_file": "Music-unpitchedclef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-unpitchedclef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Music-unpitchedclef.svg",
+          "author": "Music-neutralclef.svg: Popadius\nderivative work: User:RicHard-59",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "oktavierende-schlussel",
+      "term": "Oktavierende Schlüssel",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Eine unter oder über dem Notenschlüssel geschriebene 8 gibt eine Oktavierung in die jeweilige Richtung an.\n\nBisweilen findet man anstelle der 8 auch eine 15 (seltener eine 16), die das Versetzen um zwei Oktaven anzeigt.\n\nSelten wird eine Verschiebung um eine Oktave nach oben durch zwei Schlüssel anstelle eines Schlüssels bezeichnet.",
+      "images": [
+        {
+          "file": "assets/symbols/octaveclef3.jpg",
+          "source_file": "Octaveclef3.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Octaveclef3.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Octaveclef3.jpg",
+          "author": "Victorandr",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/octaveclef4.jpg",
+          "source_file": "Octaveclef4.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Octaveclef4.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Octaveclef4.jpg",
+          "author": "Victorandr",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/octaveclef.svg",
+          "source_file": "Octaveclef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Octaveclef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Octaveclef.svg",
+          "author": "The New Mikemoral  ♪♫",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "file": "assets/symbols/octaveclef5.jpg",
+          "source_file": "Octaveclef5.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Octaveclef5.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Octaveclef5.jpg",
+          "author": "Victorandr",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/music-gclef2.jpg",
+          "source_file": "Music-GClef2.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-GClef2.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Music-GClef2.jpg",
+          "author": "Victorandr",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "tabulatur",
+      "term": "Tabulatur",
+      "aliases": [],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Diese Notation wird häufig bei Zupfinstrumenten verwendet, wobei die Notenlinien hier für die einzelnen Saiten stehen und mit Zahlen auf den Linien notiert wird, bei welchem Bund die Saite zu greifen ist. \n\nWird auch für Noten in Griffschrift der steirischen Harmonika verwendet.",
+      "images": [
+        {
+          "file": "assets/symbols/music-tabclef.svg",
+          "source_file": "Music-TabClef.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-TabClef.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Music-TabClef.svg",
+          "author": "1234qwer1234qwer4",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "akkolade-geschweifte-klammer",
+      "term": "Akkolade (geschweifte Klammer)",
+      "aliases": [
+        "Akkolade"
+      ],
+      "categories": [
+        "Schlüssel"
+      ],
+      "description": "Verbindet zwei oder mehr Stimmen, die gleichzeitig gespielt werden (z. B. rechte und linke Hand beim Klavier, Orchester etc.)",
+      "images": [
+        {
+          "file": "assets/symbols/accolade.svg",
+          "source_file": "Accolade.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Accolade.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Accolade.svg",
+          "author": "Mikael Häggström",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+        }
+      ]
+    },
+    {
+      "id": "doppelte-note",
+      "term": "Doppelte Note",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-doublewholenote.svg",
+          "source_file": "Music-doublewholenote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-doublewholenote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Music-doublewholenote.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "doppelte-pause",
+      "term": "Doppelte Pause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-doublewholerest.svg",
+          "source_file": "Music-doublewholerest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-doublewholerest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Music-doublewholerest.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "ganze-note",
+      "term": "Ganze Note",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-wholenote.svg",
+          "source_file": "Music-wholenote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-wholenote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Music-wholenote.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "ganze-pause",
+      "term": "Ganze Pause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-wholerest.svg",
+          "source_file": "Music-wholerest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-wholerest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Music-wholerest.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "halbe-note",
+      "term": "Halbe Note",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-halfnote.svg",
+          "source_file": "Music-halfnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-halfnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Music-halfnote.svg",
+          "author": "Music-halfnote.png: trivial, author unknown / abgeleitetes Werk: Marnanel",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "halbe-pause",
+      "term": "Halbe Pause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-halfrest.svg",
+          "source_file": "Music-halfrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-halfrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Music-halfrest.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "viertelnote",
+      "term": "Viertelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-quarternote.svg",
+          "source_file": "Music-quarternote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-quarternote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Music-quarternote.svg",
+          "author": "Sherbyte",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "viertelpause",
+      "term": "Viertelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/crochet2-de.svg",
+          "source_file": "Crochet2 de.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Crochet2_de.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Crochet2_de.svg",
+          "author": "File:Crochet2.svg: Lucash\nderivative work: HerrAdams",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "achtelnote",
+      "term": "Achtelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-eighthnote.svg",
+          "source_file": "Music-eighthnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-eighthnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Music-eighthnote.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "achtelpause",
+      "term": "Achtelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-eighthrest.svg",
+          "source_file": "Music-eighthrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-eighthrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Music-eighthrest.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "sechzehntelnote",
+      "term": "Sechzehntelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-sixteenthnote.svg",
+          "source_file": "Music-sixteenthnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-sixteenthnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Music-sixteenthnote.svg",
+          "author": "Music-sixteenthnote.png: User:Denelson83\nderivative work: RicHard-59",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "sechzehntelpause",
+      "term": "Sechzehntelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-sixteenthrest.svg",
+          "source_file": "Music-sixteenthrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-sixteenthrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Music-sixteenthrest.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "zweiunddreissigstelnote",
+      "term": "Zweiunddreißigstelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-thirtysecondnote.svg",
+          "source_file": "Music-thirtysecondnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-thirtysecondnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Music-thirtysecondnote.svg",
+          "author": "Popadius",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "zweiunddreissigstelpause",
+      "term": "Zweiunddreißigstelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-thirtysecondrest.svg",
+          "source_file": "Music-thirtysecondrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-thirtysecondrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Music-thirtysecondrest.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "vierundsechzigstelnote",
+      "term": "Vierundsechzigstelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/sixtyfourth-note.svg",
+          "source_file": "Sixtyfourth-note.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sixtyfourth-note.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sixtyfourth-note.svg",
+          "author": "Music-sixtyfourthnote.png: Denelson83\nderivative work: Gregors (talk) 06:47, 8 March 2011 (UTC)",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "vierundsechzigstelpause",
+      "term": "Vierundsechzigstelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-sixtyfourthrest.svg",
+          "source_file": "Music-sixtyfourthrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-sixtyfourthrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Music-sixtyfourthrest.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "hundertachtundzwanzigstelnote",
+      "term": "Hundertachtundzwanzigstelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-hundredtwentyeighthnote.svg",
+          "source_file": "Music-hundredtwentyeighthnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-hundredtwentyeighthnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Music-hundredtwentyeighthnote.svg",
+          "author": "Gregors, Denelson83",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "hundertachtundzwanzigstelpause",
+      "term": "Hundertachtundzwanzigstelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/music-hundredtwentyeighthrest.svg",
+          "source_file": "Music-hundredtwentyeighthrest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-hundredtwentyeighthrest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Music-hundredtwentyeighthrest.svg",
+          "author": "File:Music-hundredtwentyeighthrest.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "zweihundertsechsundfunfzigstelnote",
+      "term": "Zweihundertsechsundfünfzigstelnote",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/semigarrapatea.svg",
+          "source_file": "Semigarrapatea.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Semigarrapatea.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Semigarrapatea.svg",
+          "author": "File:Music-hundredtwentyeighthnote.png: Denelson83\nFile:Semigarrapatea.png: Ferbr1\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "zweihundertsechsundfunfzigstelpause",
+      "term": "Zweihundertsechsundfünfzigstelpause",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "",
+      "images": [
+        {
+          "file": "assets/symbols/silencio-de-semigarrapatea.svg",
+          "source_file": "Silencio de semigarrapatea.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Silencio_de_semigarrapatea.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Silencio_de_semigarrapatea.svg",
+          "author": "File:Music-hundredtwentyeighthrest.png: Denelson83\nFile:Silencio de semigarrapatea.png: Ferbr1\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "pause-uber-mehrere-takte",
+      "term": "Pause über mehrere Takte",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "Wird in mehreren aufeinanderfolgenden Takten pausiert, kann dies durch einen dicken waagerechten Strich angezeigt werden, über dem die Anzahl der Takte vermerkt wird.",
+      "images": [
+        {
+          "file": "assets/symbols/music-measurerest.svg",
+          "source_file": "Music-measurerest.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-measurerest.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Music-measurerest.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "punktierte-note",
+      "term": "Punktierte Note",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "Ein rechts neben der Note platzierter Punkt verlängert diese um die Hälfte ihres Wertes. Eine punktierte Viertelnote beispielsweise hat damit eine Dauer von drei Achtelnoten. Stehen zwei Punkte neben einer Note, wird diese um drei Viertel (also um die Hälfte und zusätzlich noch einmal um ein Viertel) ihres Wertes verlängert, drei Punkte verlängern um 7/8 (die Hälfte und ein Viertel und ein Achtel des Notenwertes), vier Punkte – nur sehr selten verwendet – entsprechend um 15/16. Pausen können in gleicher Weise punktiert werden.",
+      "images": [
+        {
+          "file": "assets/symbols/music-dotnote.svg",
+          "source_file": "Music-dotnote.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-dotnote.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Music-dotnote.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "balken",
+      "term": "Balken",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "Balken zwischen den Notenhälsen von Achteln oder Noten mit geringerem Wert werden äquivalent zu den Fähnchen eingesetzt. Diese Art der Zusammenfassung dient der optischen Gliederung der Noten. Selten werden in moderner Notation Balken statt der Fähnchen an einzelnen Noten verwendet.",
+      "images": [
+        {
+          "file": "assets/symbols/music-beam.svg",
+          "source_file": "Music-beam.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-beam.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Music-beam.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "file": "assets/symbols/sixteenth-note-run.svg",
+          "source_file": "Sixteenth note run.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Sixteenth_note_run.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sixteenth_note_run.svg",
+          "author": "File:Sixteenth note run.png: Pko\nVectorization: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "ghost-notes",
+      "term": "Ghost Notes",
+      "aliases": [],
+      "categories": [
+        "Notenwerte und Pausen"
+      ],
+      "description": "Eine Note mit einem rhythmischen Wert, allerdings keiner erkennbaren Tonhöhe. Hauptsächlich bei Rhythmus-Instrumenten (Schlagzeug, Perkussion) zu finden.",
+      "images": [
+        {
+          "file": "assets/symbols/ghost-note.png",
+          "source_file": "Ghost note.png",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ghost_note.png",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ghost_note.png",
+          "author": "Dagtorfleson",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "kreuz",
+      "term": "Kreuz",
+      "aliases": [
+        "Erhöhungszeichen"
+      ],
+      "categories": [
+        "Versetzungszeichen"
+      ],
+      "description": "(Erhöhungszeichen)Erhöht die Note um einen chromatischen Halbtonschritt. Auf der Klaviatur wird eine Taste nach rechts gerückt. Aus C wird Cis, aus D → Dis, E → E-is, F → Fis, G → Gis, A → A-is, H → His.",
+      "images": [
+        {
+          "file": "assets/symbols/music-sharp.svg",
+          "source_file": "Music-sharp.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-sharp.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Music-sharp.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "term": "B",
+      "aliases": [
+        "Be",
+        "Erniedrigungszeichen"
+      ],
+      "categories": [
+        "Versetzungszeichen"
+      ],
+      "description": "(Erniedrigungszeichen) Erniedrigt die Note um einen chromatischen Halbtonschritt. Auf der Klaviatur wird eine Taste nach links gerückt. Aus C wird Ces, aus D → Des, E → Es, F → Fes, G → Ges, A → As, H → B.",
+      "images": [
+        {
+          "file": "assets/symbols/music-flat.svg",
+          "source_file": "Music-flat.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-flat.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Music-flat.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "doppelkreuz",
+      "term": "Doppelkreuz",
+      "aliases": [],
+      "categories": [
+        "Versetzungszeichen"
+      ],
+      "description": "(Doppelte Erhöhung)Erhöht die Note um zwei chromatische Halbtonschritte. Auf der Klaviatur wird zwei Tasten nach rechts gerückt. Dem Notennamen wird „-isis“ angehängt. Statt der Taste C müsste dann D angeschlagen werden; namentlich aber „Cisis“.",
+      "images": [
+        {
+          "file": "assets/symbols/music-doublesharp.svg",
+          "source_file": "Music-doublesharp.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-doublesharp.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Music-doublesharp.svg",
+          "author": "Lucash",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "doppel-b",
+      "term": "Doppel-b",
+      "aliases": [],
+      "categories": [
+        "Versetzungszeichen"
+      ],
+      "description": "(Doppelte Erniedrigung)Erniedrigt die Note um zwei chromatische Halbtonschritte. Auf der Klaviatur wird zwei Tasten nach links gerückt. Dem Notennamen wird „-eses“ angehängt.",
+      "images": [
+        {
+          "file": "assets/symbols/music-doubleflat.svg",
+          "source_file": "Music-doubleflat.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-doubleflat.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Music-doubleflat.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "auflosungszeichen",
+      "term": "Auflösungszeichen",
+      "aliases": [],
+      "categories": [
+        "Versetzungszeichen"
+      ],
+      "description": "Löst für diese Note und die in gleicher Höhe im selben Takt folgenden das vorhergehende Vor- bzw. Versetzungszeichen auf.",
+      "images": [
+        {
+          "file": "assets/symbols/music-natural.svg",
+          "source_file": "Music-natural.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-natural.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Music-natural.svg",
+          "author": "DustyComputer",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "erhohungs-vorzeichen",
+      "term": "Erhöhungs-Vorzeichen",
+      "aliases": [],
+      "categories": [
+        "Vorzeichen"
+      ],
+      "description": "(Hier am Bsp. Cis-Dur und ais-Moll) Diese  Kreuze werden im Quintenabstand aufwärts notiert (Fis–Cis–Gis usw.), d. h. nach der Reihenfolge ihres Auftretens im Uhrzeigersinn des Quintenzirkels.",
+      "images": [
+        {
+          "file": "assets/symbols/c-sharp-major-a-sharp-minor.svg",
+          "source_file": "C-sharp-major a-sharp-minor.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:C-sharp-major_a-sharp-minor.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/C-sharp-major_a-sharp-minor.svg",
+          "author": "Rettinghaus",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ]
+    },
+    {
+      "id": "erniedrigungs-vorzeichen",
+      "term": "Erniedrigungs-Vorzeichen",
+      "aliases": [],
+      "categories": [
+        "Vorzeichen"
+      ],
+      "description": "(Hier am Bsp. Ces-Dur und as-Moll) Diese b's werden im Quintenabstand abwärts notiert (B–Es–As usw.), d. h. nach der Reihenfolge ihres Auftretens gegen den Uhrzeigersinn des Quintenzirkels.",
+      "images": [
+        {
+          "file": "assets/symbols/c-flat-major-a-flat-minor.svg",
+          "source_file": "C-flat-major a-flat-minor.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:C-flat-major_a-flat-minor.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/C-flat-major_a-flat-minor.svg",
+          "author": "Rettinghaus",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ]
+    },
+    {
+      "id": "oktava",
+      "term": "Oktava",
+      "aliases": [],
+      "categories": [
+        "Oktavierung"
+      ],
+      "description": "Ein oberhalb der zu spielenden Passage platziertes 8va-Zeichen (=ottava alta) zeigt dem Spieler, dass diese eine Oktave höher gespielt werden soll.\n\nEin unterhalb der zu spielenden Passage platziertes 8va-Zeichen, alternativ in der modernen Musik auch ein 8vb (=ottava bassa), zeigt dem Spieler, dass diese eine Oktave tiefer gespielt werden soll.",
+      "images": [
+        {
+          "file": "assets/symbols/one-octave-up.jpg",
+          "source_file": "One octave up.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:One_octave_up.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/One_octave_up.jpg",
+          "author": "Special-T",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/one-octave-down.jpg",
+          "source_file": "One octave down.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:One_octave_down.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/One_octave_down.jpg",
+          "author": "Special-T",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "quindicesima",
+      "term": "Quindicesima",
+      "aliases": [],
+      "categories": [
+        "Oktavierung"
+      ],
+      "description": "Ein oberhalb der zu spielenden Passage platziertes 15ma-Zeichen (=quindicesima alta) zeigt dem Spieler, dass diese zwei Oktaven höher gespielt werden soll.\n\nEin unterhalb der zu spielenden Passage platziertes 15ma-Zeichen, alternativ in der modernen Musik auch ein 15mb (=quindicesima bassa), zeigt dem Spieler, dass diese zwei Oktaven tiefer gespielt werden soll.",
+      "images": [
+        {
+          "file": "assets/symbols/two-octaves-up.jpg",
+          "source_file": "Two octaves up.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Two_octaves_up.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Two_octaves_up.jpg",
+          "author": "Special-T",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/two-octaves-down.jpg",
+          "source_file": "Two octaves down.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Two_octaves_down.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Two_octaves_down.jpg",
+          "author": "Special-T",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "spezifische-taktvorschrift",
+      "term": "Spezifische Taktvorschrift",
+      "aliases": [],
+      "categories": [
+        "Takt- und Metronomangaben"
+      ],
+      "description": "Die untere Zahl gibt den Wert des Grundschlages als entsprechenden Notenwert an, die obere die Anzahl der Grundschläge. In nebenstehendem Beispiel nimmt jeder Takt Noten und/oder Pausen im Gesamtwert von drei Viertelnoten ein.",
+      "images": [
+        {
+          "file": "assets/symbols/music-timesig.svg",
+          "source_file": "Music-timesig.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-timesig.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Music-timesig.svg",
+          "author": "File:Music-timesig.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "spezielle-taktvorschrift",
+      "term": "Spezielle Taktvorschrift",
+      "aliases": [],
+      "categories": [
+        "Takt- und Metronomangaben"
+      ],
+      "description": "Diese alternative spezielle Taktvorschrift repräsentiert das {{Bruch|4|4}}-Taktmaß.",
+      "images": [
+        {
+          "file": "assets/symbols/music-commontime.svg",
+          "source_file": "Music-commontime.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-commontime.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Music-commontime.svg",
+          "author": "File:Music-commontime.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "alla-breve",
+      "term": "Alla breve",
+      "aliases": [],
+      "categories": [
+        "Takt- und Metronomangaben"
+      ],
+      "description": "Diese spezielle Taktvorschrift repräsentiert das {{Bruch|2|2}}-Taktmaß.",
+      "images": [
+        {
+          "file": "assets/symbols/music-cuttime.svg",
+          "source_file": "Music-cuttime.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-cuttime.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Music-cuttime.svg",
+          "author": "File:Music-cuttime.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "metronomangabe",
+      "term": "Metronomangabe",
+      "aliases": [],
+      "categories": [
+        "Takt- und Metronomangaben"
+      ],
+      "description": "Anzahl der Noten pro Minute, hier: 120 Viertelnoten pro Minute.",
+      "images": [
+        {
+          "file": "assets/symbols/music-metronome.svg",
+          "source_file": "Music-metronome.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-metronome.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Music-metronome.svg",
+          "author": "Die Autorenschaft wurde nicht in einer maschinell lesbaren Form angegeben. Es wird Hibernate als Autor angenommen (basie",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "pianopianissimo",
+      "term": "pianopianissimo",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": ", auch pianissimo possibileextrem leise",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-pianississimo.svg",
+          "source_file": "Music dynamic pianississimo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_pianississimo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Music_dynamic_pianississimo.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "pianissimo",
+      "term": "pianissimo",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "sehr leise",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-pianissimo.svg",
+          "source_file": "Music dynamic pianissimo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_pianissimo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Music_dynamic_pianissimo.svg",
+          "author": "Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "term": "piano",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "leise",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-piano.svg",
+          "source_file": "Music dynamic piano.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_piano.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Music_dynamic_piano.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "mezzopiano",
+      "term": "mezzopiano",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "halbleise",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-mezzo-piano.svg",
+          "source_file": "Music dynamic mezzo piano.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_mezzo_piano.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Music_dynamic_mezzo_piano.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "mezzoforte",
+      "term": "mezzoforte",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "halblaut",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-mezzo-forte.svg",
+          "source_file": "Music dynamic mezzo forte.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_mezzo_forte.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Music_dynamic_mezzo_forte.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "forte",
+      "term": "forte",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "laut",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-forte.svg",
+          "source_file": "Music dynamic forte.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_forte.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Music_dynamic_forte.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "fortissimo",
+      "term": "fortissimo",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "sehr laut",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-fortissimo.svg",
+          "source_file": "Music dynamic fortissimo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_fortissimo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Music_dynamic_fortissimo.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "fortefortissimo",
+      "term": "fortefortissimo",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "extrem laut",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-fortississimo.svg",
+          "source_file": "Music dynamic fortississimo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_fortississimo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Music_dynamic_fortississimo.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "sforzando",
+      "term": "sforzando",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "/sforzatoakzentuiert laute Note oder Akkord",
+      "images": [
+        {
+          "file": "assets/symbols/music-expression-sforzando-sfz.svg",
+          "source_file": "Music expression sforzando sfz.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_expression_sforzando_sfz.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Music_expression_sforzando_sfz.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "fortepiano",
+      "term": "fortepiano",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "schneller Wechsel von laut nach leise",
+      "images": [
+        {
+          "file": "assets/symbols/music-dynamic-fortepiano.svg",
+          "source_file": "Music dynamic fortepiano.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_dynamic_fortepiano.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Music_dynamic_fortepiano.svg",
+          "author": "User:Stannered",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "crescendo",
+      "term": "crescendo",
+      "aliases": [],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "lauter werden",
+      "images": [
+        {
+          "file": "assets/symbols/music-crescendo.svg",
+          "source_file": "Music-crescendo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-crescendo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Music-crescendo.svg",
+          "author": "Tomgreep",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "decrescendo",
+      "term": "decrescendo",
+      "aliases": [
+        "diminuendo"
+      ],
+      "categories": [
+        "Lautstärke"
+      ],
+      "description": "(oder diminuendo)leiser werden",
+      "images": [
+        {
+          "file": "assets/symbols/music-diminuendo.svg",
+          "source_file": "Music-diminuendo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-diminuendo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Music-diminuendo.svg",
+          "author": "Ricordisamoa",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "akzent",
+      "term": "Akzent",
+      "aliases": [],
+      "categories": [
+        "Lautstärke",
+        "Artikulation"
+      ],
+      "description": "Töne mit Akzent werden wesentlich lauter gespielt als andere Töne (schlagartige Erhöhung der Lautstärke)",
+      "images": [
+        {
+          "file": "assets/symbols/music-marcato.svg",
+          "source_file": "Music-marcato.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-marcato.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Music-marcato.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "arpeggio",
+      "term": "Arpeggio",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Dieses Zeichen zeigt an, dass die Töne des nachfolgenden Akkords nicht gleichzeitig, sondern kurz nacheinander angespielt werden. Mit einem kleinen Pfeil am Ende der Wellenlinie kann angedeutet werden, ob das Arpeggio von unten (Standardfall) oder von oben zu spielen ist.",
+      "images": [
+        {
+          "file": "assets/symbols/music-arpeggio.svg",
+          "source_file": "Music-arpeggio.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-arpeggio.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Music-arpeggio.svg",
+          "author": "Sbrools",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "staccato",
+      "term": "Staccato",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Kurzes „Abstoßen“ der Töne.Töne verstummen schon während der notierten Dauer (üblicherweise auf der Hälfte). Rest der Dauer ist stumm. Zur Darstellung eines Portato wurde früher der Staccato-Punkt mit einem Legato-Bogen kombiniert.",
+      "images": [
+        {
+          "file": "assets/symbols/music-staccato.svg",
+          "source_file": "Music-staccato.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-staccato.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Music-staccato.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "staccatissimo",
+      "term": "Staccatissimo",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Scharfes Abstoßen der Töne. Siehe Staccato nur noch kürzere Klingdauer. Unter Umständen kann dies auch die kürzeste nur realisierbare Klingdauer meinen, da -issimo eigentlich so ... wie möglich bedeutet.",
+      "images": [
+        {
+          "file": "assets/symbols/music-staccatissimo.svg",
+          "source_file": "Music-staccatissimo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-staccatissimo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Music-staccatissimo.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "portato",
+      "term": "Portato",
+      "aliases": [
+        "Tenuto"
+      ],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "oder Tenutoheißt 'gehalten', meint aber nicht legato (fließend gebunden), sondern dass die Intensität für die notierte Dauer statisch gehalten werden soll. Der Portato-Strich kann daher auch mit einem staccato-Punkt kombiniert (staccato-tenuto) werden und meint dann ein vor der notierten Dauer abruptes Abreißen der Lautstärke, bzw. kurze, aber für ihre Dauer statisch gehaltene Klingdauern.",
+      "images": [
+        {
+          "file": "assets/symbols/music-tenuto.svg",
+          "source_file": "Music-tenuto.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-tenuto.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Music-tenuto.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "fermate",
+      "term": "Fermate",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Verlängerung des Tons oder der Pause über die notierte Dauer hinaus. Neben dieser Bedeutung für die Artikulation wird die Fermate auch für die Markierung eines Endes (fine) verwendet, etwa in Kanons oder bei Stücken mit Wiederholung vom Anfang.",
+      "images": [
+        {
+          "file": "assets/symbols/music-fermata.svg",
+          "source_file": "Music-fermata.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-fermata.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Music-fermata.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "legato-bogen",
+      "term": "Legato-Bogen",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Zeigt ein Binden der Töne, das Legato an, wird dann auch als Bindebogen bezeichnet. Der Bogen kann außerdem musikalische Phrasen anzeigen, wird dann Phrasierungsbogen genannt, oder bei Vokalmusik ein Melisma und ist dann ein Textierungsbogen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-legato.svg",
+          "source_file": "Music-legato.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-legato.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Music-legato.svg",
+          "author": "File:Music-legato.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "haltebogen",
+      "term": "Haltebogen",
+      "aliases": [],
+      "categories": [
+        "Artikulation"
+      ],
+      "description": "Zeigt einen durchgehenden Ton an, der durch mehrere gleich hohe Noten dargestellt wird (z.&nbsp;B. über Taktgrenzen hinweg).",
+      "images": [
+        {
+          "file": "assets/symbols/music-tie.svg",
+          "source_file": "Music-tie.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-tie.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Music-tie.svg",
+          "author": "File:Music-tie.png: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "wiederholungszeichen",
+      "term": "Wiederholungszeichen",
+      "aliases": [],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "Es hat die Form eines Schlussstrichs mit zwei Punkten auf derjenigen Seite, in deren Richtung die Wiederholung von einem oder mehreren Takten verlangt wird. Am Beginn eines Musikstücks wird kein Wiederholungszeichen notiert; die Wiederholung erfolgt also bei fehlendem linken (öffnenden) Wiederholungszeichen vom Anfang an.",
+      "images": [
+        {
+          "file": "assets/symbols/music-repeat.svg",
+          "source_file": "Music-repeat.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-repeat.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Music-repeat.svg",
+          "author": "Sperry1975",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "voltenklammern",
+      "term": "Voltenklammern",
+      "aliases": [],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "(auch: Klammer, Haus) werden eingesetzt, wenn ein Takt oder mehrere am Ende des Wiederholungsteils nach erfolgter Wiederholung übersprungen bzw. durch einen abweichenden Takt ersetzt werden sollen. Somit ergibt sich für die folgende Notation ein klarer Ablauf.",
+      "images": [
+        {
+          "file": "assets/symbols/music-volte.svg",
+          "source_file": "Music-volte.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-volte.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Music-volte.svg",
+          "author": "File:Music-volte.png: Denelson83\nVectorization: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "assets/symbols/wiederholungszeichen2.png",
+          "source_file": "Wiederholungszeichen2.png",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Wiederholungszeichen2.png",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Wiederholungszeichen2.png",
+          "author": "",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "da-capo",
+      "term": "Da capo",
+      "aliases": [],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "(„Vom Kopf“) Anweisung, das Musikstück vom Beginn an zu wiederholen. Oft gefolgt von der italienischen Anweisung al fine („bis zum Ende“, „bis zum Schluss“), wobei das Ende durch das Wort fine (in der Barockmusik auch durch eine Fermate) markiert wird, oder von al coda („bis zur Coda“), was bedeutet, zum Coda-Zeichen vorzuspringen und ab dort den Schluss des Musikstücks zu spielen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-dacapo.svg",
+          "source_file": "Music-dacapo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-dacapo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Music-dacapo.svg",
+          "author": "File:Music-dacapo.png: Denelson83\nVectorization: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "dal-segno",
+      "term": "Dal Segno",
+      "aliases": [],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "(„Vom Zeichen“) Anweisung, das Musikstück ab der durch das Segno bezeichneten Stelle zu wiederholen. Kann wie Da capo mit den Anweisungen al fine bzw. al coda kombiniert werden.",
+      "images": [
+        {
+          "file": "assets/symbols/music-dalsegno.svg",
+          "source_file": "Music-dalsegno.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-dalsegno.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Music-dalsegno.svg",
+          "author": "File:Music-dalsegno.png: Denelson83\nVectorization: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "segno",
+      "term": "Segno",
+      "aliases": [],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "Sprungmarke für die Anweisung dal segno.",
+      "images": [
+        {
+          "file": "assets/symbols/segnoteken.svg",
+          "source_file": "SegnoTeken.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:SegnoTeken.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/SegnoTeken.svg",
+          "author": "derivative work: Johannes Rössel (talk)\nSegnoTeken.jpg: Der ursprünglich hochladende Benutzer war Bemoeial in der Wikipe",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "kopf",
+      "term": "Kopf",
+      "aliases": [
+        "Kreuzkopf",
+        "Coda"
+      ],
+      "categories": [
+        "Musikalischer Ablauf"
+      ],
+      "description": "oder Kreuzkopf Markiert den Beginn des Schlussteils eines Musikstücks, der Coda, zu dem durch die Anweisungen D.S. al coda (Dal segno al coda) bzw. D.C. al coda (Da capo al coda) gesprungen wird. Üblich ist auch die Notierung mit zwei Köpfen, wobei in der Wiederholung beim Erreichen des ersten Kopfes direkt zum zweiten gesprungen wird, meist in Verbindung mit der Anweisung D.C. al &#x1D10C; – &#x1D10C; bzw. D.S. al &#x1D10C; – &#x1D10C;.",
+      "images": [
+        {
+          "file": "assets/symbols/coda-sign.svg",
+          "source_file": "Coda sign.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Coda_sign.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Coda_sign.svg",
+          "author": "Sbrools",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "simile",
+      "term": "Simile",
+      "aliases": [],
+      "categories": [
+        "Abbreviaturen"
+      ],
+      "description": "(„ähnlich“), auch „Faulenzer“ Bezeichnet, dass die vorangehende Notengruppe bzw. der vorangehende Takt identisch zu wiederholen ist. Wird das Zeichen zwischen zwei Taktstrichen geschrieben, bedeutet es die Wiederholung eines ganzen Taktes, steht es über einem Taktstrich, so bedeutet es die Wiederholung einer Gruppe von zwei Takten.",
+      "images": [
+        {
+          "file": "assets/symbols/music-simile.svg",
+          "source_file": "Music-simile.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-simile.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Music-simile.svg",
+          "author": "Ummagumma",
+          "license": "Public domain",
+          "license_url": null
+        }
+      ]
+    },
+    {
+      "id": "tremolo",
+      "term": "Tremolo",
+      "aliases": [],
+      "categories": [
+        "Abbreviaturen"
+      ],
+      "description": "Die geschriebene Note bezeichnet die Gesamtdauer der Tonwiederholungen, die Anzahl der darübergesetzten Striche die Unterteilung z.&nbsp;B. als Achtel, Sechzehntel oder Zweiunddreißigstel.  Wenn unterschiedliche Tonhöhen notiert sind, ist das Tremolo zwischen diesen in schnellem Wechsel auszuführen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-tremolo.svg",
+          "source_file": "Music-tremolo.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-tremolo.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Music-tremolo.svg",
+          "author": "Sperry1975",
+          "license": "Public domain",
+          "license_url": null
+        },
+        {
+          "file": "assets/symbols/music-tremolo-shortcut.png",
+          "source_file": "Music Tremolo shortcut.png",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music_Tremolo_shortcut.png",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Music_Tremolo_shortcut.png",
+          "author": "File:Music Tremolo shortcut.jpg: Kivgaen\nderivative work: HerrAdams",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "id": "pedal-drucken",
+      "term": "Pedal drücken",
+      "aliases": [],
+      "categories": [
+        "Pedalgebrauch"
+      ],
+      "description": "Hinweis für den Spieler, das Fortepedal herunterzudrücken.",
+      "images": [
+        {
+          "file": "assets/symbols/pedal-mark-1.svg",
+          "source_file": "Pedal Mark 1.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Pedal_Mark_1.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pedal_Mark_1.svg",
+          "author": "Rehua",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
+    },
+    {
+      "id": "pedal-loslassen",
+      "term": "Pedal loslassen",
+      "aliases": [],
+      "categories": [
+        "Pedalgebrauch"
+      ],
+      "description": "Hinweis für den Spieler, das Fortepedal zu lösen.",
+      "images": [
+        {
+          "file": "assets/symbols/music-pedalup.svg",
+          "source_file": "Music-pedalup.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-pedalup.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Music-pedalup.svg",
+          "author": "Music-pedalup.png: Denelson83\nderivative work: Graingert (talk)",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "durchgangiger-pedalgebrauch",
+      "term": "Durchgängiger Pedalgebrauch",
+      "aliases": [],
+      "categories": [
+        "Pedalgebrauch"
+      ],
+      "description": "Genauere Darstellung des Gebrauchs des Fortepedals. Die untere Linie kennzeichnet den Zeitraum, in dem das Pedal gedrückt gehalten wird. Das umgedrehte «V» (Λ) gibt an, dass hier das Pedal kurz angehoben und sofort wieder herunter gedrückt wird.",
+      "images": [
+        {
+          "file": "assets/symbols/music-pedal0.svg",
+          "source_file": "Music-pedal0.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-pedal0.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Music-pedal0.svg",
+          "author": "Victorandr",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "file": "assets/symbols/music-pedal.svg",
+          "source_file": "Music-pedal.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Music-pedal.svg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Music-pedal.svg",
+          "author": "Original author: Denelson83\nVectorisation: Ekips39",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    }
+  ]
+}
