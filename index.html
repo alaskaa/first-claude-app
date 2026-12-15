@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Musiksymbol-Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Musiksymbol-Quiz</h1>
+    <div class="score" aria-live="polite">Richtig: <strong id="score">0</strong></div>
+  </header>
+
+  <main>
+    <section id="start" class="start">
+      <p>Du hörst und siehst einen Begriff. Tippe auf das passende Symbol.</p>
+      <button id="start-btn" class="primary">Quiz starten</button>
+    </section>
+
+    <section id="quiz" class="quiz" hidden>
+      <div class="prompt">
+        <h2 id="term" aria-live="assertive"></h2>
+        <button id="speak-btn" class="speak" aria-label="Begriff vorlesen" title="Nochmal anhören">🔊</button>
+      </div>
+      <div id="choices" class="choices" role="group" aria-label="Symbole zur Auswahl"></div>
+    </section>
+  </main>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <footer class="footer">
+    Begriffe: <a href="https://de.wikipedia.org/wiki/Liste_musikalischer_Symbole">Wikipedia</a> (CC BY-SA 4.0) ·
+    Bilder: Wikimedia Commons, siehe <a href="https://github.com/alaskaa/first-claude-app/blob/main/CREDITS.md">Bildnachweise</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
