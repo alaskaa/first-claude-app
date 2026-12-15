@@ -111,12 +111,12 @@ function renderChoice(symbol) {
   btn.setAttribute("aria-label", `Symbol ${els.choices.children.length + 1}`);
 
   const img = document.createElement("img");
-  img.src = pick(symbol.images).file;
+  img.src = pick(symbol.images).url;
   img.alt = ""; // alt text would give the answer away
   img.addEventListener("error", () => {
     img.replaceWith(Object.assign(document.createElement("span"), {
       className: "missing",
-      textContent: "Bild fehlt – scripts/fetch_images.py ausführen",
+      textContent: "Bild konnte nicht geladen werden",
     }));
   });
   btn.appendChild(img);
