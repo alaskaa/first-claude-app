@@ -2,7 +2,11 @@
 
 A quiz app for learning musical notation symbols (e.g. *Ganze Note*, *Akkolade*).
 
-## Run the quiz
+## Play online
+
+https://alaskaa.github.io/first-claude-app/ (GitHub Pages, published from `main`)
+
+## Run the quiz locally
 
 ```
 python3 -m http.server 8000
